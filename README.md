@@ -48,8 +48,8 @@ project/
 ### 1. Клонирование репозитория
 
 ```bash
-git clone <URL вашего репозитория>
-cd project
+git clone https://github.com/Bravoad/TronServiceApi
+cd ./TronServiceApi
 ```
 
 ### 2. Настройка переменных окружения
